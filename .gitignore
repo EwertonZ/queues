@@ -1,0 +1,83 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.pyc
+
+# Arquivos temporários
+*.log
+*.pot
+*.mo
+
+# Environments
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Build
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Caches
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- Pydantic Settings / dotenv ---
+.env
+*.env
+.env.*
+
+# --- FastAPI / Uvicorn ---
+*.db
+*.sqlite3
+
+# --- Celery ---
+celerybeat.pid
+celerybeat-schedule
+celerybeat-schedule.db
+
+# --- Docker ---
+# Evita copiar camadas locais, build intermediário etc.
+Dockerfile~
+docker-compose.override.yml
+docker-compose.*.yml
+.dockerignore
+
+# --- VSCode ---
+.vscode/
+*.code-workspace
+
+# --- IDEs ---
+.idea/
+*.iml
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Testes ---
+.coverage
+htmlcov/
+.pytest_cache/
+.junit/
+.tox/
+.mypy_cache/
