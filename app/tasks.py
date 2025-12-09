@@ -19,7 +19,7 @@ def process_data(self, data: str):
             meta={
                 "step": step,
                 "total": total_steps,
-                "percent": int((step / total_steps) * 100)
+                "percent": int((step / total_steps) * 100),
             }
         )
 

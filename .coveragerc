@@ -1,0 +1,7 @@
+[run]
+omit =
+    app/celery_worker.py
+    app/__init__.py
+
+[report]
+show_missing = True
